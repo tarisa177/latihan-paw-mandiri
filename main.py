@@ -16,7 +16,7 @@ def beranda():
     return {"pesan": "API KRS berjalan"}
 
 # Ganti angka 5 di bawah dengan digit terakhir NIM kamu (jika 0, tetap 5)
-A = 5
+A = 9
 
 # TODO tingkat 3: CORSMiddleware untuk http://localhost:3000
 app.add_middleware(
