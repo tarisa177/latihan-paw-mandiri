@@ -7,7 +7,6 @@ except ImportError:
     from database import Base
 
 
-# TODO: class Matkul(Base) untuk tabel matkul: id, kode, nama, sks
 class Matkul(Base):
     __tablename__ = "matkul"
 
@@ -15,3 +14,4 @@ class Matkul(Base):
     kode: Mapped[str] = mapped_column(String(15), unique=True, nullable=False)
     nama: Mapped[str] = mapped_column(String(100), nullable=False)
     sks: Mapped[int] = mapped_column(Integer, nullable=False)
+    deskripsi: Mapped[str | None] = mapped_column(String(255), nullable=True)
